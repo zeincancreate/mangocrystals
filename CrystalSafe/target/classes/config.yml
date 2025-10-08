@@ -1,0 +1,20 @@
+
+# List of enabled regions for crystals
+regions: []
+
+# Whitelist or blacklist mode for crystal protection
+# mode: 'blacklist' (default) - crystals are blocked everywhere except enabled regions
+# mode: 'whitelist' - crystals are allowed everywhere except disabled regions
+mode: blacklist
+
+# Worlds where CrystalSafe is completely disabled
+disabled-worlds:
+	- world_lobby
+	- world_creative
+
+# Block damage control per region (true = crystals break blocks, false = only entity damage)
+blockdamage:
+	default: true
+	regions:
+		# region_name: true/false
+		# example_region: false

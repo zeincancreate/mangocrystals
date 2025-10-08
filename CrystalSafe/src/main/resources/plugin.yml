@@ -1,0 +1,19 @@
+name: CrystalSafe
+version: '2.0.0'
+main: com.crystalsafe.CrystalSafePlugin
+api-version: '1.21'
+depend: [WorldGuard]
+softdepend: [ProtocolLib]
+author: Z31N
+description: Manage End Crystal placement and explosions in WorldGuard regions
+
+commands:
+  crystalsafe:
+    description: Manage End Crystal settings for WorldGuard regions
+    usage: /crystalsafe <info|help|list|reload|region <enabled|disabled>>
+    aliases: [cs]
+
+permissions:
+  crystalsafe.admin:
+    description: Allows access to all CrystalSafe commands.
+    default: op
